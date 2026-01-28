@@ -15,7 +15,7 @@ use strict;
 Keywords: base32, base 32, crockford's base 32
 
 
-=head1 SEE ALSO
+=head1 prepend:SEE ALSO
 
 L<https://www.crockford.com/base32.html>
 
